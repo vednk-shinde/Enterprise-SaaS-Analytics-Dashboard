@@ -1,0 +1,9 @@
+unzip analytics-dashboard-repo.zip
+cd analytics-dashboard
+git init
+git add -A
+git commit -m "Unpack project: Next.js dashboard, custom charts, mock live metrics"
+
+git remote add origin https://github.com/vednk-shinde/Enterprise-SaaS-Analytics-Dashboard.git
+git branch -M main
+git push --force origin main
